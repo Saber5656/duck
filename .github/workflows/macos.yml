@@ -2,9 +2,7 @@ name: macOS
 
 on:
   pull_request:
-  push:
-    branches:
-      - main
+    branches: [release]
 
 jobs:
   build:
